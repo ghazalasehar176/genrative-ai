@@ -1,0 +1,18 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+data_backup/
+# Environment variables
+.env
+.env.*
+
+# Keep example configuration
+!.env.example
+
+# Customer and test records
+data/*.csv
+
+# Local backup files
+app_backup.py

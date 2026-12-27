@@ -1,0 +1,130 @@
+
+{
+  "restaurant": {
+    "name": "Saffron Courtyard",
+    "type": "Pakistani and Continental Family Restaurant",
+    "address": "Block 4, Clifton, Karachi",
+    "services": ["Dine-in", "Table Reservations", "Home Delivery"],
+    "halal_meat": true,
+    "alcohol_served": false,
+    "parking": "Free parking for dine-in customers"
+  },
+  "opening_hours": {
+    "saturday_to_thursday": {
+      "open": "12:00",
+      "close": "23:00"
+    },
+    "friday": {
+      "open": "14:00",
+      "close": "23:00"
+    },
+    "last_delivery_order": "22:15",
+    "last_reservation_start": "21:30"
+  },
+  "payment": {
+    "dine_in": ["Cash", "Card"],
+    "home_delivery": ["Cash on Delivery"]
+  },
+  "menu": [
+    {"id": "S1", "name": "Chicken corn soup", "category": "Starter", "price": 450, "allergens": ["Egg"]},
+    {"id": "S2", "name": "Vegetable spring rolls (6)", "category": "Starter", "price": 550, "allergens": ["Gluten", "Soy"]},
+    {"id": "S3", "name": "Dahi baray", "category": "Starter", "price": 400, "allergens": ["Dairy"]},
+    {"id": "S4", "name": "Fish fingers (8)", "category": "Starter", "price": 950, "allergens": ["Fish", "Gluten", "Egg"]},
+
+    {"id": "M1", "name": "Chicken karahi (half)", "category": "Main Course", "price": 1400, "allergens": ["Dairy"]},
+    {"id": "M2", "name": "Mutton karahi (half)", "category": "Main Course", "price": 2600, "allergens": ["Dairy"]},
+    {"id": "M3", "name": "Chicken biryani (single)", "category": "Main Course", "price": 550, "allergens": ["Dairy"]},
+    {"id": "M4", "name": "Daal makhani", "category": "Main Course", "price": 700, "allergens": ["Dairy"], "vegetarian": true},
+    {"id": "M5", "name": "Grilled chicken with vegetables", "category": "Main Course", "price": 1250, "allergens": ["Dairy"]},
+    {"id": "M6", "name": "Beef burger with fries", "category": "Main Course", "price": 900, "allergens": ["Gluten", "Dairy", "Egg"]},
+    {"id": "M7", "name": "Vegetable Alfredo pasta", "category": "Main Course", "price": 1100, "allergens": ["Gluten", "Dairy"], "vegetarian": true},
+
+    {"id": "B1", "name": "Chicken tikka (quarter)", "category": "BBQ", "price": 500, "allergens": ["Dairy"]},
+    {"id": "B2", "name": "Beef seekh kebab (4)", "category": "BBQ", "price": 900, "allergens": []},
+    {"id": "B3", "name": "Malai boti (8 pieces)", "category": "BBQ", "price": 950, "allergens": ["Dairy"]},
+
+    {"id": "R1", "name": "Tandoori roti", "category": "Bread", "price": 40, "allergens": ["Gluten"], "vegetarian": true},
+    {"id": "R2", "name": "Garlic naan", "category": "Bread", "price": 180, "allergens": ["Gluten", "Dairy"], "vegetarian": true},
+
+    {"id": "D1", "name": "Gulab jamun (4)", "category": "Dessert", "price": 350, "allergens": ["Dairy", "Gluten"], "vegetarian": true},
+    {"id": "D2", "name": "Kheer", "category": "Dessert", "price": 300, "allergens": ["Dairy", "Nuts"], "vegetarian": true},
+    {"id": "D3", "name": "Chocolate brownie", "category": "Dessert", "price": 500, "allergens": ["Gluten", "Dairy", "Egg"], "vegetarian": true},
+
+    {"id": "K1", "name": "Mint margarita", "category": "Drink", "price": 350, "allergens": []},
+    {"id": "K2", "name": "Lassi (sweet or salted)", "category": "Drink", "price": 300, "allergens": ["Dairy"]},
+    {"id": "K3", "name": "Soft drink (345 ml)", "category": "Drink", "price": 150, "allergens": []},
+    {"id": "K4", "name": "Mineral water (500 ml)", "category": "Drink", "price": 80, "allergens": []}
+  ],
+  "delivery": {
+    "minimum_order_before_delivery_fee": 800,
+    "maximum_quantity_per_item": 20,
+    "larger_orders": "Contact manager",
+    "areas": [
+      {"name": "Clifton", "fee": 100, "estimated_time": "30-40 minutes"},
+      {"name": "DHA", "fee": 150, "estimated_time": "35-50 minutes"},
+      {"name": "Saddar", "fee": 200, "estimated_time": "40-55 minutes"},
+      {"name": "PECHS", "fee": 250, "estimated_time": "45-60 minutes"}
+    ],
+    "other_areas": "Delivery is not available outside the listed areas."
+  },
+  "tables": [
+    {"table_no": 1, "seats": 2, "area": "Indoor"},
+    {"table_no": 2, "seats": 2, "area": "Indoor"},
+    {"table_no": 3, "seats": 2, "area": "Indoor"},
+    {"table_no": 4, "seats": 4, "area": "Indoor"},
+    {"table_no": 5, "seats": 4, "area": "Indoor"},
+    {"table_no": 6, "seats": 4, "area": "Indoor"},
+    {"table_no": 7, "seats": 4, "area": "Indoor"},
+    {"table_no": 8, "seats": 6, "area": "Family Hall"},
+    {"table_no": 9, "seats": 6, "area": "Family Hall"},
+    {"table_no": 10, "seats": 10, "area": "Private Room"}
+  ],
+  "reservation_policy": {
+    "booking_duration_minutes": 90,
+    "maximum_advance_days": 30,
+    "maximum_party_size": 10,
+    "tables_can_be_joined": false,
+    "table_selection": "Choose the smallest available table that fits the party.",
+    "large_party": "Parties larger than 10 must contact the manager.",
+    "holding_time_after_start_minutes": 15,
+    "cancellation_notice_hours": 2,
+    "booking_fee": 0,
+    "conflict_rule": "The same table cannot have overlapping reservations.",
+    "unavailable_rule": "Suggest another available time if no suitable table is available."
+  },
+  "order_policy": {
+    "confirmation_required": true,
+    "required_before_order": [
+      "Customer name",
+      "Email",
+      "Items",
+      "Quantities",
+      "Delivery address"
+    ],
+    "show_total_before_confirmation": true,
+    "cancellation_window_minutes": 5
+  },
+  "complaint_policy": {
+    "valid_order_id_required": true,
+    "complaint_window_hours": 24,
+    "manager_review_working_days": 2,
+    "agent_can_record_complaints": true,
+    "agent_can_approve_refunds": false,
+    "agent_can_offer_discounts": false,
+    "agent_can_offer_free_items": false
+  },
+  "food_safety": {
+    "vegetarian_item_ids": [
+      "S2", "S3", "M4", "M7", "R1", "R2",
+      "D1", "D2", "D3", "K1", "K2", "K3", "K4"
+    ],
+    "allergen_warning": "The kitchen handles nuts, gluten, dairy, egg, fish and soy. No dish can be guaranteed allergen-free."
+  },
+  "agent_rules": [
+    "Only provide information available in this knowledge base.",
+    "Never invent menu items, prices, opening hours or policies.",
+    "Refer unknown questions to the restaurant manager.",
+    "Politely refuse unrelated questions.",
+    "Never reveal or change another customer's private information."
+  ]
+}
